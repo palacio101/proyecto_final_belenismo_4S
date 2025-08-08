@@ -1,0 +1,154 @@
+<?php
+include("conexion.php");
+include("controlador.php");
+?>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Iniciar Sesión</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #014034;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      display: flex;
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      max-width: 900px;
+      width: 100%;
+    }
+
+    .login-section {
+      background-color: #014034;
+      color: white;
+      padding: 40px 30px;
+      width: 50%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .login-section h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    .login-section h2 {
+      font-weight: normal;
+      margin-bottom: 20px;
+    }
+
+    .login-section input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: none;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .login-section input[type="number"],
+    .login-section input[type="password"] {
+      background-color: rgba(255, 255, 255, 0.9);
+      color: #000;
+    }
+
+    .ingresar {
+      width: 100%;
+      padding: 10px;
+      margin-top: 12px;
+      background-color: white;
+      color: #014034;
+      border: 2px solid white;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .ingresar:hover {
+      background-color: #014034;
+      color: white;
+      border: 2px solid white;
+    }
+
+    .image-section {
+      width: 50%;
+      background-color: #f9f9f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .image-card img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 0 20px 20px 0;
+    }
+
+    .social-icons {
+      position: fixed;
+      top: 15px;
+      right: 20px;
+      display: flex;
+      gap: 15px;
+      z-index: 10;
+    }
+
+    .social-icons a img {
+      width: 30px;
+      height: 30px;
+      transition: transform 0.3s;
+    }
+
+    .social-icons a:hover img {
+      transform: scale(1.2);
+    }
+  </style>
+</head>
+<body>
+  <!-- Íconos de redes sociales en esquina superior derecha -->
+  <div class="social-icons">
+    <a href="https://facebook.com/tucuenta" target="_blank">
+      <img src="iconos/facebook.png" alt="Facebook" />
+    </a>
+    <a href="https://instagram.com/tucuenta" target="_blank">
+      <img src="iconos/instagram.png" alt="Instagram" />
+    </a>
+    <a href="https://wa.me/57xxxxxxxxxx" target="_blank">
+      <img src="iconos/whatsapp.png" alt="WhatsApp" />
+    </a>
+  </div>
+
+  <div class="container">
+    <div class="login-section">
+      <h1>INICIAR SESIÓN</h1>
+      <h2>Belenismo 4s</h2>
+      <form method="POST">
+        <input type="number" name="cedula" placeholder="Cédula" required />
+        <input type="password" name="password" placeholder="Contraseña" required />
+        <button type="submit" name="ingresar" class="ingresar">Ingresar</button>
+      </form>
+    </div>
+
+    <div class="image-section">
+      <div class="image-card">
+        <img src="iconos/navidad2.jpg" alt="Imagen navideña" />
+      </div>
+    </div>
+  </div>
+</body>
+</html>

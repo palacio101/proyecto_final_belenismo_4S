@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Restablecer Contraseña</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background-color: #f8f9fa;
+      color: #1b4332;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-image: url('iconos/fondo-navidad-2.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+    .reset-container {
+      width: 400px;
+      border-radius: 20px;
+      background-color: rgba(255,255,255,0.95);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      padding: 2rem;
+      text-align: center;
+    }
+    h1 {
+      font-size: 24px;
+      color: #1b4332;
+      margin-bottom: 10px;
+    }
+    h2 {
+      margin-bottom: 20px;
+      font-weight: normal;
+      color: #2d6a4f;
+    }
+    p {
+      margin-bottom: 20px;
+      color: #155357;
+      font-size: 15px;
+    }
+    input[type="email"] {
+      width: 100%;
+      padding: 0.8rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      background-color: #f9f9f9;
+    }
+    input[type="email"]:focus {
+      border-color: #1b4332;
+      outline: none;
+      box-shadow: 0 0 0 2px rgba(27, 67, 50, 0.2);
+    }
+    .enviar {
+      width: 100%;
+      padding: 10px;
+      background-color: #1E696E;
+      color: white;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+      transition: background-color 0.3s ease;
+    }
+    .enviar:hover {
+      background-color: #155357;
+    }
+    .links {
+      margin-top: 15px;
+      font-size: 14px;
+    }
+    .links a {
+      color: #1b4332;
+      text-decoration: none;
+    }
+    .links a:hover {
+      text-decoration: underline;
+    }
+    .success-message {
+      background-color: #d4edda;
+      color: #155724;
+      padding: 10px;
+      border-radius: 5px;
+      margin-bottom: 15px;
+      font-size: 14px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="reset-container">
+    <h1>Restablecer Contraseña</h1>
+    <h2>Belenismo 4S</h2>
+    <p>Ingresa tu correo electrónico y te enviaremos un enlace para restablecer tu contraseña.</p>
+    <div class="success-message" id="successMessage">
+      ✅ Enlace enviado exitosamente.
+    </div>
+    <form action="enviar_enlace.php" method="POST">
+      <input type="email" id="email" name="email" placeholder="Correo Electrónico" required />
+      <input class="enviar" type="submit" value="Enviar enlace de restablecimiento" />
+    </form>
+    <div class="links">
+      <a href="index.php">Volver al inicio</a>
+    </div>
+  </div>
+  <footer style="width:100%;text-align:center;padding:1rem 0 0.5rem 0;font-size:0.95rem;color:#888;background:none;position: fixed;left:0;bottom:0;z-index:100;box-shadow:0 -2px 8px rgba(30,105,110,0.10);">
+    © ConstruSoftware. Propiedad de ConstruSoftware.
+  </footer>
+</body>
+</html>
